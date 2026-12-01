@@ -1,0 +1,184 @@
+🌊 CoastGuard AI – AI-Powered Coastal Pollution Detection & Monitoring
+
+CoastGuard AI is an AI-powered coastal monitoring application designed to identify and analyse visible plastic waste and pollution along beaches and coastal environments using computer vision and machine learning.
+
+The application provides an interactive Streamlit dashboard where users can upload coastal images, perform AI-based image analysis, view detection results, record observation locations, and generate pollution assessment reports.
+
+The project aims to support environmental awareness and contribute to smarter coastal pollution monitoring.
+
+⸻
+
+🌍 Project Overview
+
+Plastic pollution is a growing environmental concern affecting oceans, beaches, marine ecosystems, and coastal communities.
+
+CoastGuard AI explores how artificial intelligence and computer vision can assist in identifying visible waste in coastal photographs.
+
+Users can upload beach or coastal images and analyse them through an object detection pipeline. The dashboard also provides observation tracking and visual reporting features.
+
+✨ Key Features
+
+* AI-Based Image Analysis: Analyse uploaded beach and coastal photographs using YOLOv8 object detection.
+* Plastic Waste Identification: Explore the identification of visible plastic bottles, bags, wrappers, and other waste categories.
+* Annotated Image Visualization: Display analysed photographs with object detection results and bounding boxes when detections are available.
+* AI Explanation: Generate an explanation of the image analysis results.
+* Pollution DNA: View pollution-related insights based on the recorded observation.
+* Impact Report Generation: Generate reports summarising coastal pollution observations.
+* Geographical Observation Tracking: Record beach names, observation details, latitude, and longitude.
+* Intelligence Map: Visualize recorded coastal observations geographically.
+* Interactive Dashboard: User-friendly interface developed using Streamlit.
+
+🛠️ Technologies Used
+
+Technology	Purpose
+Python	Core programming language
+Streamlit	Interactive web dashboard
+YOLOv8	Object detection
+OpenCV	Image processing
+Ultralytics	YOLO model implementation
+NumPy	Numerical operations
+Pillow	Image handling
+Pandas	Data handling
+
+🧠 AI Model
+
+The current prototype uses the YOLOv8n model (yolov8n.pt) with COCO-pretrained weights for general object detection.
+
+The model can identify supported COCO object categories, including bottles.
+
+Important model limitation: The standard COCO-pretrained model is not specifically trained to identify marine plastic waste categories such as plastic bags, snack wrappers, or fishing nets. Reliable identification of these categories requires a custom-trained model using an appropriate marine litter dataset.
+
+The project is designed to support future integration of custom-trained YOLOv8 weights.
+
+⚙️ How the Application Works
+
+1. Upload a beach or coastal photograph.
+2. Enter the observation name and coastal location.
+3. Provide the geographical coordinates (latitude and longitude).
+4. Run the AI image analysis.
+5. View available object detection results.
+6. Review the AI-generated explanation.
+7. Explore pollution-related insights.
+8. Generate an impact report.
+9. View the observation on the geographical intelligence map.
+
+📸 Application Screenshots
+
+Add your actual Streamlit dashboard screenshots here.
+
+Suggested screenshots:
+
+* Main dashboard
+* Image upload section
+* AI analysis results
+* Annotated image
+* Pollution DNA section
+* Impact report
+* Geographical intelligence map
+
+Example:
+
+![CoastGuard AI Dashboard](screenshots/dashboard.png)
+![AI Analysis](screenshots/analysis.png)
+![Intelligence Map](screenshots/map.png)
+
+💻 Installation and Setup
+
+1. Clone the repository
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+2. Navigate to the project directory
+
+cd CoastGuard-AI
+
+3. Create a virtual environment
+
+python -m venv venv
+
+4. Activate the virtual environment
+
+Windows:
+
+venv\Scripts\activate
+
+Linux / macOS:
+
+source venv/bin/activate
+
+5. Install dependencies
+
+pip install -r requirements.txt
+
+6. Download YOLOv8 weights
+
+Ensure the required yolov8n.pt model weights are available. Ultralytics can download the pretrained weights automatically when configured to do so.
+
+7. Run the application
+
+streamlit run app.py
+
+Open the local application in your browser:
+
+http://localhost:8501
+
+Note: Replace app.py with your actual Streamlit entry-point filename if it is different.
+
+📁 Project Structure
+
+CoastGuard-AI/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── yolov8n.pt
+│
+├── assets/
+│   └── images/
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── analysis.png
+│   └── map.png
+│
+├── uploads/
+│
+└── reports/
+
+This is a suggested structure. Adjust it to match your actual repository.
+
+🌱 Future Enhancements
+
+* Train a custom YOLOv8 model using marine plastic waste datasets.
+* Improve detection of plastic bags, bottles, wrappers, and fishing nets.
+* Integrate real-time coastal monitoring using drone imagery.
+* Introduce satellite imagery-based coastal pollution analysis.
+* Improve geographical pollution tracking.
+* Develop pollution severity classification.
+* Integrate historical pollution data for trend analysis.
+* Explore automated coastal pollution alerts.
+
+🎯 Project Objective
+
+The primary objective of CoastGuard AI is to explore the application of artificial intelligence and computer vision in environmental monitoring.
+
+By combining image analysis, geographical observation tracking, and interactive reporting, the project aims to provide a foundation for technology-assisted coastal pollution assessment.
+
+⚠️ Disclaimer
+
+CoastGuard AI is an experimental environmental monitoring prototype. Its predictions depend on the capabilities and training data of the selected object detection model.
+
+It does not independently measure water quality, chemical contamination, toxicity, or microplastics. Uploaded images and location details should not be treated as verified environmental survey data unless independently validated.
+
+👩‍💻 Developer
+
+Chandana R.
+
+B.E. – Information Technology
+Don Bosco Institute of Technology, Bengaluru
+
+Areas of Interest: Artificial Intelligence, Machine Learning, Python, and Computer Vision.
+
+⸻
+
+⭐ If you find this project interesting, consider starring the repository!
